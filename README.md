@@ -32,5 +32,5 @@ https://expense-api-grishikesh.onrender.com
 Deployed on Render (PaaS) using Gunicorn.
 
 ## Future improvements
-Move to PostgreSQL for persistent storage
-Add authentication 
+1. Move to PostgreSQL for persistent storage
+2. Add authentication 
