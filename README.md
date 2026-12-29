@@ -26,4 +26,3 @@ POST /expenses
 Python, Flask, SQLite, REST
 
 ## Deployment
-[Add the live link tomorrow]
