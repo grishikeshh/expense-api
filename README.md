@@ -26,3 +26,11 @@ POST /expenses
 Python, Flask, SQLite, REST
 
 ## Deployment
+## Live demo
+https://expense-api-grishikesh.onrender.com
+
+Deployed on Render (PaaS) using Gunicorn.
+
+## Future improvements
+Move to PostgreSQL for persistent storage
+Add authentication 

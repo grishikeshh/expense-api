@@ -1,6 +1,6 @@
 import requests
 
-BASE = "http://127.0.0.1:5000"
+BASE = "https://expense-api-grishikesh.onrender.com"
 
 # valid expense
 r = requests.post(f"{BASE}/expenses",json={"amount": 120, "category": "Food", "note": "Lunch"})
